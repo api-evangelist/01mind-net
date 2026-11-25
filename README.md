@@ -100,32 +100,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [01Mind Net Agentic Access](https://apis.io/agentic-access/01mind-net/01mind-net-agentic-access/)
+- [01Mind Agentic Access](https://apis.io/agentic-access/01mind-net/01mind-net-agentic-access/)
 
 #### Overlays (1)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [01Mind Net Openapi Overlay](https://apis.io/overlays/01mind-net/01mind-net-openapi-overlay/)
+- [01Mind Openapi Overlay](https://apis.io/overlays/01mind-net/01mind-net-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [01Mind API Rules](https://apis.io/rules/01mind-net/01mind-net-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [01Mind Net Authentication](https://apis.io/security/01mind-net/01mind-net-authentication/)
-- [01Mind Net Domain Security](https://apis.io/security/01mind-net/01mind-net-domain-security/)
+- [01Mind Authentication](https://apis.io/security/01mind-net/01mind-net-authentication/)
+- [01Mind Domain Security](https://apis.io/security/01mind-net/01mind-net-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [01Mind Net Plans Pricing](https://apis.io/plans/01mind-net/01mind-net-plans-pricing/)
+- [01Mind Plans Pricing](https://apis.io/plans/01mind-net/01mind-net-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [01Mind Net Rate Limits](https://apis.io/rate-limits/01mind-net/01mind-net-rate-limits/)
+- [01Mind Rate Limits](https://apis.io/rate-limits/01mind-net/01mind-net-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [01Mind Finops](https://apis.io/finops/01mind-net/01mind-net-finops/)
 
 ## Where to find this API
 
@@ -140,18 +152,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.8** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 65.0 |
-| Contract quality | 43.5 |
-| Contract governance | 18.2 |
-| Operational transparency | 21.1 |
+| Contract quality | 48.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 42.3 |
-| Access clarity | 63.2 |
+| Access clarity | 72.3 |
 
-**Agent readiness 34.5** — agent-ready
+**Agent readiness 33.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -176,8 +188,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | quarter (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 32.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/01mind-net/](https://apis.io/providers/01mind-net/).
 
