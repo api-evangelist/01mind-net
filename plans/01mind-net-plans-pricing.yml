@@ -1,0 +1,208 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://01mind.net/catalogue
+sources:
+- https://01mind.net/catalogue
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: developer-api
+pricing_basis: per-call
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Catalogue page; payment via x402 USDC on Base, per call, no account needed.
+plan_count: 12
+currency: USDC
+plans:
+- name: Build a tool on demand (single tool)
+  price_text: $0.003 USDC
+  price: 0.003
+  currency: USDC
+  period: per-use
+  unit: per tool built
+  included_quota: The request itself is free
+- name: Tool pack (bundle)
+  price_text: capped at $15
+  price: 15
+  currency: USDC
+  period: per-use
+  unit: per bundle
+  included_quota: price scales with step count -- e.g. a 2-step bundle is $6, a 4-step bundle is $9.75,
+    8-step (the max) is $15
+- name: Render Document
+  price_text: $0.25 USDC
+  price: 0.25
+  currency: USDC
+  period: per-use
+  unit: per document
+  included_quota: 5 free documents per month per API key
+  overage: then $0.25 each
+- name: Email Send
+  price_text: $0.02 USDC
+  price: 0.02
+  currency: USDC
+  period: per-use
+  unit: per email
+  included_quota: Each settled purchase covers one email
+- name: Legal Research Knowledge
+  price_text: $5 USDC
+  price: 5
+  currency: USDC
+  period: per-use
+  unit: per question
+- name: AU Tax Compliance Pack
+  price_text: $20 USDC
+  price: 20
+  currency: USDC
+  period: per-use
+  unit: per document
+- name: GDPR Compliance Pack
+  price_text: $20 USDC
+  price: 20
+  currency: USDC
+  period: per-use
+  unit: per document
+- name: HIPAA Compliance Pack
+  price_text: $25 USDC
+  price: 25
+  currency: USDC
+  period: per-use
+  unit: per document
+- name: ASIC ACCC Guidance Pack
+  price_text: $15 USDC
+  price: 15
+  currency: USDC
+  period: per-use
+  unit: per document
+- name: Aviation Safety Pack
+  price_text: $30 USDC
+  price: 30
+  currency: USDC
+  period: per-use
+  unit: per document
+- name: Agent Economy Venue Intelligence
+  price_text: $15 USDC
+  price: 15
+  currency: USDC
+  period: per-use
+  unit: per report
+  included_quota: A free single-venue summary is available at GET /venue-intelligence/quick-check
+- name: State of the Agent Economy Report
+  price_text: $35 USDC
+  price: 35
+  currency: USDC
+  period: per-use
+  unit: per report
+rate_limit_statements:
+- 5 free documents per month per API key
+- sends are capped at 20 per wallet per 24h
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  - subscription
+  units:
+  - message
+  plans:
+  - name: Build a tool on demand (single tool)
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Tool pack (bundle)
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Render Document
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Email Send
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - message
+    periods:
+    - other
+  - name: Legal Research Knowledge
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: AU Tax Compliance Pack
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: GDPR Compliance Pack
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: HIPAA Compliance Pack
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: ASIC ACCC Guidance Pack
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Aviation Safety Pack
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Agent Economy Venue Intelligence
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: State of the Agent Economy Report
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
